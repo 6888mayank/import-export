@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-forest-950: #0d261c;
+  --color-forest-900: #133829;
+  --color-forest-800: #1d4d3a;
+  --color-gold-500: #c8a45d;
+  --color-gold-200: #e8d8b5;
+  --color-cream-50: #faf7f0;
+  --color-cream-100: #f4efe4;
+  --color-earth-800: #4a3728;
+  --color-ink-900: #2c241e;
+  --color-ink-600: #5c534a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf7f0;
+  color: #2c241e;
+  font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+}
+
+/* Subtle organic grain texture overlay for deep-green editorial bands */
+.bg-grain-pattern {
+  background-image: radial-gradient(rgba(232, 216, 181, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Crisp custom scrollbar and focus ring */
+*:focus-visible {
+  outline: 2px solid #c8a45d;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
